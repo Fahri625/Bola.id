@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - BOLA.ID</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            <span>BOLA.ID</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-buttons" id="navButtons">
+            <a href="signin.html" class="btn btn-outline">Sign In</a>
+            <a href="signup.html" class="btn btn-primary">Sign Up</a>
+        </div>
+        <div class="menu-toggle" id="mobileMenu">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        <div class="page-header">
+            <h1>About BOLA.ID</h1>
+            <p>We are a creative agency driven by design and technology. Our mission is to help brands build meaningful digital experiences.</p>
+        </div>
+
+        <section class="page-content">
+            <div class="glass-card text-content" style="margin-bottom: 3rem;">
+                <h3>Our Story</h3>
+                <p>Founded in 2026, BOLA.ID started with a simple idea: that web design shouldn't just be functional, it should be an experience. We blend aesthetics with cutting-edge technology to deliver products that stand out in the crowded digital landscape.</p>
+                <p>Over the years, we've helped startups and established enterprises alike reimagine their online presence. We believe in continuous innovation, pushing the boundaries of what's possible on the web.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-card text-content">
+                    <h3>Our Vision</h3>
+                    <p>To be the leading creative agency that redefines the standards of digital experiences worldwide.</p>
+                </div>
+                <div class="glass-card text-content">
+                    <h3>Our Mission</h3>
+                    <p>To empower businesses through thoughtful design and robust engineering, creating products that people love to use.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BOLA.ID. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('mobileMenu').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('nav-active');
+        });
+    </script>
+</body>
+</html>
